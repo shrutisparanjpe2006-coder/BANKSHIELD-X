@@ -8,6 +8,23 @@ BANKSHIELD X is a Python-based banking security monitoring prototype combining e
 
 ## Key Features
 
+## Project Screenshots
+
+### 1. Desktop Security Operations
+![BANKSHIELD X Desktop SOC](screenshots/desktop-soc.png)
+
+### 2. Executive Overview Dashboard
+![Executive Overview](screenshots/executive-overview.png)
+
+### 3. Risk Analysis
+![Risk Analysis](screenshots/executive-risk-events.png)
+
+### 4. Threat Intelligence Center
+![Threat Intelligence](screenshots/threat-intelligence.png)
+
+### 5. Databricks Gold Threat Events
+![Databricks Gold](screenshots/databricks-gold.png)
+
 - **Desktop Security Operations Center:** Windows-friendly Tkinter application for monitoring security events.
 - **Web Security Dashboard:** Interactive Streamlit and Plotly dashboard with executive analytics and threat intelligence.
 - **Synthetic Event Generation:** Generates sample banking security events for demonstration.

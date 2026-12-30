@@ -1,0 +1,12 @@
+[
+    {
+        "incident_id": "INC-20261227105830-evt_001307",
+        "event_id": "evt_001307",
+        "user_id": "employee_037",
+        "severity": "CRITICAL",
+        "risk_score": 98.8,
+        "reason": "repeated failed logins, unusually large data access, unregistered device, unusual access hour",
+        "status": "OPEN",
+        "created_at": "2026-12-27T05:28:30.017635+00:00"
+    }
+]
